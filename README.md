@@ -1,5 +1,13 @@
 # html-tstring
 
+ARCHIVED. This package is no longer in active development.
+
+Instead, see the very actively developed [tdom](https://pypi.org/project/tdom/) package for a more powerful and flexible approach to HTML templating in Python.
+
+---
+
+PAST VERSIONS.
+
 A 🤘 rockin' t-string HTML templating system for Python 3.14.
 
 [![PyPI](https://img.shields.io/pypi/v/html-tstring.svg)](https://pypi.org/project/html-tstring/)
